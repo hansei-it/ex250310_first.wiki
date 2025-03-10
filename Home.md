@@ -1,6 +1,7 @@
 Welcome to the ex250310_first wiki!
 
 [네이버~](https://www.never.com)
+* [[C언어 주요 문법 정리]]
 
 ***
 ## 1. 연습 제목 1
